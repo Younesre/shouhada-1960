@@ -12,7 +12,6 @@
 
     <!-- مكتبة قراءة QR Code -->
     <script src="https://unpkg.com/html5-qrcode"></script>
-
 </head>
 
 <body>
@@ -37,7 +36,6 @@
 
         </div>
 
-
         <!-- واجهة الماسح -->
         <div class="scanner-card">
 
@@ -48,18 +46,17 @@
                 وامسح رمز QR.
             </div>
 
-            <button id="startBtn" onclick="startScanner()">
+            <button type="button" id="startBtn" onclick="startScanner()">
                 <span>📷</span> تشغيل الكاميرا
             </button>
 
-            <button id="stopBtn" onclick="stopScanner()" hidden>
+            <button type="button" id="stopBtn" onclick="stopScanner()" hidden>
                 إيقاف الكاميرا
             </button>
 
         </div>
 
-
-        <!-- واجهة عرض الشهيدة -->
+        <!-- واجهة عرض الشخصية -->
         <div id="result" hidden>
 
             <div class="result-title">
@@ -70,25 +67,22 @@
 
             </div>
 
-            <!-- صورة الشهيدة تتغير حسب QR Code -->
             <img
                 id="shahida-photo"
                 src=""
-                alt="صورة الشهيدة"
+                alt="صورة الشخصية"
                 class="martyr-image"
             >
 
-            <!-- اسم الشهيدة -->
             <h2 class="martyr-name" id="martyr-name"></h2>
 
-            <!-- معلومات الشهيدة -->
             <p class="martyr-info" id="martyr-info"></p>
 
             <p class="honor">
                 المجد والخلود لشهدائنا الأبرار
             </p>
 
-            <button onclick="scanAgain()">
+            <button type="button" onclick="scanAgain()">
                 مسح QR آخر
             </button>
 
@@ -96,15 +90,12 @@
 
     </main>
 
-
     <footer>
         الجزائر | 11 ديسمبر 1960
     </footer>
-
 
     <!-- ملف JavaScript -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
