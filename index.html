@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ذاكرة 11 ديسمبر 1960</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- مكتبة قراءة QR Code -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h2>🇩🇿 ذاكرة 11 ديسمبر 1960</h2>
+    </header>
+
+    <main>
+
+        <!-- مقدمة الموقع -->
+        <div class="intro">
+
+            <p class="date">11 DECEMBER 1960</p>
+
+            <h1>شهداء الحرية</h1>
+
+            <p>
+                امسح رمز QR لاكتشاف إحدى الشخصيات
+                المرتبطة بمظاهرات 11 ديسمبر 1960.
+            </p>
+
+        </div>
+
+
+        <!-- واجهة الماسح -->
+        <div class="scanner-card">
+
+            <div id="reader"></div>
+
+            <div id="scanner-message">
+                اضغط على الزر لفتح الكاميرا
+                وامسح رمز QR.
+            </div>
+
+            <button id="startBtn" onclick="startScanner()">
+                <span>📷</span> تشغيل الكاميرا
+            </button>
+
+            <button id="stopBtn" onclick="stopScanner()" hidden>
+                إيقاف الكاميرا
+            </button>
+
+        </div>
+
+
+        <!-- واجهة عرض الشهيدة -->
+        <div id="result" hidden>
+
+            <div class="result-title">
+
+                <span>🇩🇿</span>
+
+                <h2>شهيدة من شهداء الجزائر</h2>
+
+            </div>
+
+            <!-- صورة الشهيدة تتغير حسب QR Code -->
+            <img
+                id="shahida-photo"
+                src=""
+                alt="صورة الشهيدة"
+                class="martyr-image"
+            >
+
+            <!-- اسم الشهيدة -->
+            <h2 class="martyr-name" id="martyr-name"></h2>
+
+            <!-- معلومات الشهيدة -->
+            <p class="martyr-info" id="martyr-info"></p>
+
+            <p class="honor">
+                المجد والخلود لشهدائنا الأبرار
+            </p>
+
+            <button onclick="scanAgain()">
+                مسح QR آخر
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        الجزائر | 11 ديسمبر 1960
+    </footer>
+
+
+    <!-- ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
